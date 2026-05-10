@@ -1,0 +1,15 @@
+Get Access Token :
+
+https://orgfarm-bf8c9084b5-dev-ed.develop.my.salesforce.com/services/oauth2/token
+
+3MVG9WVXk15qiz1LT_mRzMJDd0.ZEMyJ_8UGgmWbHYiuVKZL_x9gMHTW24gvAbOAkuTv0JjxD1Rot9zAypnNJ
+
+F9338FFA62942C41CF48868812DD1090E3B6E6E7A43D0CC68DB00A2A5C418014
+
+Create Lead : 
+
+https://orgfarm-bf8c9084b5-dev-ed.develop.my.salesforce.com/services/data/v57.0/sobjects/Lead
+
+Get Lead : 
+
+https://orgfarm-bf8c9084b5-dev-ed.develop.my.salesforce.com/services/data/v57.0/query/?q=SELECT+Id,FirstName,LastName,Email,Company,Status+FROM+Lead+WHERE+Id='00QdM00000d5dThUAI'
