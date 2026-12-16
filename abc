@@ -1,15 +1,12 @@
-Get Access Token :
+Enables, configures and governs Coworker, including user access, approved data sources and agent actions.
 
-https://orgfarm-bf8c9084b5-dev-ed.develop.my.salesforce.com/services/oauth2/token
 
-3MVG9WVXk15qiz1LT_mRzMJDd0.ZEMyJ_8UGgmWbHYiuVKZL_x9gMHTW24gvAbOAkuTv0JjxD1Rot9zAypnNJ
+Salesforce Admin role + Agentforce Coworker Admin (OOTB): configure Coworker and grant user access.
+Coworker Governance (Custom, optional): approved operational monitoring and applicable administration capabilities. Restrict connector and action configuration to authorized admins.
 
-F9338FFA62942C41CF48868812DD1090E3B6E6E7A43D0CC68DB00A2A5C418014
 
-Create Lead : 
+Uses Coworker to search authorized data, ask questions and perform approved business tasks, including Marketing and Analytics.
 
-https://orgfarm-bf8c9084b5-dev-ed.develop.my.salesforce.com/services/data/v57.0/sobjects/Lead
-
-Get Lead : 
-
-https://orgfarm-bf8c9084b5-dev-ed.develop.my.salesforce.com/services/data/v57.0/query/?q=SELECT+Id,FirstName,LastName,Email,Company,Status+FROM+Lead+WHERE+Id='00QdM00000d5dThUAI'
+Access_Ai_Search (OOTB PSG): Coworker user access. Assign seat-based access if required.
+Business Data Access (Custom, as needed): minimum object CRUD, field permissions and separate sharing.
+Approved Action Access (Custom, optional): authorized agents, flows and external credential access where supported.
